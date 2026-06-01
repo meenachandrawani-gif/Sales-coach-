@@ -1,0 +1,6 @@
+{
+  "name": "Sales God Coach",
+  "description": "An advanced AI sales training agent for mastering various sales scenarios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
